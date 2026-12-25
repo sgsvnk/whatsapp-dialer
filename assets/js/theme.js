@@ -3,7 +3,7 @@
    first paint; the switch itself is wired once the DOM is ready. */
 (function () {
   const STORAGE_KEY = "wa-dialer-theme";
-  const GROUND = { light: "#f3f2f2", dark: "#171615" };
+  const GROUND = { light: "#aadefa", dark: "#0c1d3a" };
   const root = document.documentElement;
 
   // Anything other than an explicit choice means "follow the system".

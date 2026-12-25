@@ -2,6 +2,8 @@
   const form = document.getElementById("dialForm");
   const phoneInput = document.getElementById("phoneNumber");
   const hint = document.getElementById("dialHint");
+  const field = document.getElementById("phoneField");
+  const plane = document.getElementById("plane");
   const pasteButton = document.getElementById("pasteButton");
 
   const defaultHint = hint.textContent;
@@ -9,7 +11,7 @@
   const setHint = (message, isError) => {
     hint.textContent = message;
     hint.classList.toggle("is-error", Boolean(isError));
-    phoneInput.classList.toggle("is-error", Boolean(isError));
+    field.classList.toggle("is-error", Boolean(isError));
   };
 
   const clearError = () => {
@@ -23,8 +25,13 @@
   // Strip everything except digits (removes +, spaces, hyphens, parentheses).
   const cleanNumber = value => value.replace(/\D/g, "");
 
+  // The paper plane takes off while WhatsApp opens; it never delays the hand-off.
+  plane.addEventListener("animationend", () => plane.classList.remove("is-flying"));
+  window.addEventListener("pageshow", () => plane.classList.remove("is-flying"));
+
   const sendMessage = cleanedNumber => {
     phoneInput.value = "";
+    plane.classList.add("is-flying");
     window.location.href = "https://api.whatsapp.com/send?phone=" + cleanedNumber;
   };
 
