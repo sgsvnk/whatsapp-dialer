@@ -289,8 +289,8 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  height: 82px;
-  padding: 0 20px;
+  height: calc(82px + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) 20px 0;
 }
 
 .app-brand {
