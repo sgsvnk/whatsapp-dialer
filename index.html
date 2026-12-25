@@ -11,6 +11,14 @@
     <meta name="theme-color" content="#d3f5f6" media="(prefers-color-scheme: light)" id="themeColorLight" />
     <meta name="theme-color" content="#143c55" media="(prefers-color-scheme: dark)" id="themeColorDark" />
 
+    <!-- Home screen name and icon. The name tags are explicit because phones fall
+         back to the long page title when they don't use the manifest. Bump ?v= on
+         the icons here and in manifest.json when they change. -->
+    <meta name="application-name" content="WhatsApp Dialer" />
+    <meta name="apple-mobile-web-app-title" content="WhatsApp Dialer" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/favicons/apple-touch-icon.png?v=2" />
+    <link rel="manifest" href="./manifest.json?v=2" />
+
     <!-- SEO -->
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://sgsvnk.github.io/whatsapp-dialer/" />
@@ -51,11 +59,9 @@
       }
     </script>
 
-    <link rel="manifest" href="./manifest.json" />
     <link rel="icon" type="image/x-icon" href="./images/favicons/favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="./images/favicons/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./images/favicons/favicon-16x16.png" />
-    <link rel="apple-touch-icon" href="./images/favicons/apple-touch-icon.png" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -64,7 +70,7 @@
       href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap"
     />
 
-    <link rel="stylesheet" type="text/css" href="./assets/css/styles.css?ff=2" />
+    <link rel="stylesheet" type="text/css" href="./assets/css/styles.css?ff=3" />
 
     <!-- Not deferred: it must apply a stored theme before the first paint. -->
     <script src="./assets/js/theme.js?ff=2"></script>
