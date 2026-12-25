@@ -8,8 +8,8 @@
     <meta name="keywords" content="WhatsApp dialer, message unsaved number, WhatsApp without saving contact, click to chat, WhatsApp API, send WhatsApp message" />
     <meta name="author" content="sgsvnk" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="theme-color" content="#aadefa" media="(prefers-color-scheme: light)" id="themeColorLight" />
-    <meta name="theme-color" content="#0c1d3a" media="(prefers-color-scheme: dark)" id="themeColorDark" />
+    <meta name="theme-color" content="#d3f5f6" media="(prefers-color-scheme: light)" id="themeColorLight" />
+    <meta name="theme-color" content="#143c55" media="(prefers-color-scheme: dark)" id="themeColorDark" />
 
     <!-- SEO -->
     <meta name="robots" content="index, follow" />
@@ -61,7 +61,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap"
     />
 
     <link rel="stylesheet" type="text/css" href="./assets/css/styles.css?ff=2" />
@@ -70,27 +70,29 @@
     <script src="./assets/js/theme.js?ff=2"></script>
   </head>
   <body>
-    <!-- Decorative sky, clouds and hills; everything here is ignored by assistive tech. -->
+    <!-- Decorative sea; everything here is ignored by assistive tech. -->
     <div class="scene" aria-hidden="true">
-      <div class="stars">
-        <i style="left: 8%; top: 12%"></i>
-        <i style="left: 20%; top: 21%"></i>
-        <i style="left: 33%; top: 9%"></i>
-        <i style="left: 46%; top: 17%"></i>
-        <i style="left: 61%; top: 11%"></i>
-        <i style="left: 74%; top: 24%"></i>
-        <i style="left: 88%; top: 14%"></i>
-        <i style="left: 95%; top: 29%"></i>
-        <i style="left: 4%; top: 30%"></i>
-        <i style="left: 66%; top: 16%"></i>
+      <div class="sun"></div>
+      <svg class="wave wave-1" viewBox="0 0 600 60" preserveAspectRatio="none"><path d="M0 4C35 1.4 65 1.4 100 4C135 6.6 165 6.6 200 4C235 1.4 265 1.4 300 4C335 6.6 365 6.6 400 4C435 1.4 465 1.4 500 4C535 6.6 565 6.6 600 4V60H0Z" /></svg>
+      <div class="boat" id="boat">
+        <svg viewBox="0 0 126 140">
+          <path class="hull" d="M4 100C30 116 96 116 122 100L108 128C104 134 98 136 92 136H36c-8 0-14-3-17-9Z" />
+          <path class="sail-main" d="M62 4V96H12C36 72 54 40 62 4Z" />
+          <path class="sail-jib" d="M70 22C86 44 100 70 112 96H70Z" />
+          <path class="mast" d="M66 2V104" />
+        </svg>
       </div>
-      <svg class="cloud cloud-1" viewBox="0 -8 200 88"><path d="M34 76a26 26 0 0 1-3-52A40 40 0 0 1 104 18a30 30 0 0 1 45 20 20 20 0 0 1 19 38Z" /></svg>
-      <svg class="cloud cloud-2" viewBox="0 -8 200 88"><path d="M34 76a26 26 0 0 1-3-52A40 40 0 0 1 104 18a30 30 0 0 1 45 20 20 20 0 0 1 19 38Z" /></svg>
-      <svg class="cloud cloud-3" viewBox="0 -8 200 88"><path d="M34 76a26 26 0 0 1-3-52A40 40 0 0 1 104 18a30 30 0 0 1 45 20 20 20 0 0 1 19 38Z" /></svg>
-      <svg class="hills" viewBox="0 0 1200 200" preserveAspectRatio="none">
-        <path class="hill-back" d="M0 70C200 0 420 10 640 80S1040 120 1200 40V200H0Z" />
-        <path class="hill-mid" d="M0 130C180 60 330 60 560 110S980 60 1200 110V200H0Z" />
-        <path class="hill-front" d="M0 128C260 170 420 96 700 112S1080 150 1200 124V200H0Z" />
+      <svg class="wave wave-2" viewBox="0 0 600 60" preserveAspectRatio="none"><path d="M0 4C26 1.2 49 1.2 75 4C101 6.8 124 6.8 150 4C176 1.2 199 1.2 225 4C251 6.8 274 6.8 300 4C326 1.2 349 1.2 375 4C401 6.8 424 6.8 450 4C476 1.2 499 1.2 525 4C551 6.8 574 6.8 600 4V60H0Z" /></svg>
+      <svg class="wave wave-3" viewBox="0 0 600 60" preserveAspectRatio="none"><path d="M0 4C52 0.6 98 0.6 150 4C202 7.4 248 7.4 300 4C352 0.6 398 0.6 450 4C502 7.4 548 7.4 600 4V60H0Z" /></svg>
+      <svg class="wave wave-4" viewBox="0 0 600 60" preserveAspectRatio="none"><path d="M0 4C35 1.2 65 1.2 100 4C135 6.8 165 6.8 200 4C235 1.2 265 1.2 300 4C335 6.8 365 6.8 400 4C435 1.2 465 1.2 500 4C535 6.8 565 6.8 600 4V60H0Z" /></svg>
+      <!-- The shoreline runs along the bottom on phones and down the side on wide screens. -->
+      <svg class="shore shore-below" viewBox="0 0 390 48" preserveAspectRatio="none">
+        <path class="foam" d="M0 20C68 37 127 37 195 20S322 3 390 20V48H0Z" />
+        <path class="sand" d="M0 34C68 51 127 51 195 34S322 17 390 34V48H0Z" />
+      </svg>
+      <svg class="shore shore-beside" viewBox="0 0 130 800" preserveAspectRatio="none">
+        <path class="foam" d="M60 0C110 130 0 260 50 400S100 660 40 800H130V0Z" />
+        <path class="sand" d="M78 0C128 130 18 260 68 400S118 660 58 800H130V0Z" />
       </svg>
     </div>
 
@@ -128,17 +130,6 @@
     </header>
 
     <main class="app-main">
-      <svg class="plane-scene" viewBox="0 0 340 150" aria-hidden="true">
-        <path class="trail" d="M6 128C60 146 122 132 140 96c12-26-22-40-30-16-9 30 48 44 108 2" />
-        <g transform="translate(212 12)">
-          <g class="plane" id="plane">
-            <path class="wing-left" d="M4 44 116 4 44 62Z" />
-            <path class="wing-fold" d="M44 62 116 4 50 94Z" />
-            <path class="wing-right" d="M57 70 116 4 90 94Z" />
-          </g>
-        </g>
-      </svg>
-
       <h1 class="headline">WhatsApp any number</h1>
       <p class="intro">No saving, no searching. Paste a number with its country code and go.</p>
 
@@ -167,8 +158,7 @@
         <button type="submit" id="submitButton" class="submit-button">
           Send
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="m21 3-7.5 18-3.5-8-7-3.5Z" />
-            <path d="M21 3 10 13" />
+            <path d="M5 12h14M13 6l6 6-6 6" />
           </svg>
         </button>
 

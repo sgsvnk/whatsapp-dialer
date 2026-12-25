@@ -3,7 +3,7 @@
   const phoneInput = document.getElementById("phoneNumber");
   const hint = document.getElementById("dialHint");
   const field = document.getElementById("phoneField");
-  const plane = document.getElementById("plane");
+  const boat = document.getElementById("boat");
   const pasteButton = document.getElementById("pasteButton");
 
   const defaultHint = hint.textContent;
@@ -25,13 +25,13 @@
   // Strip everything except digits (removes +, spaces, hyphens, parentheses).
   const cleanNumber = value => value.replace(/\D/g, "");
 
-  // The paper plane takes off while WhatsApp opens; it never delays the hand-off.
-  plane.addEventListener("animationend", () => plane.classList.remove("is-flying"));
-  window.addEventListener("pageshow", () => plane.classList.remove("is-flying"));
+  // The boat sets sail while WhatsApp opens; it never delays the hand-off.
+  boat.addEventListener("animationend", () => boat.classList.remove("is-sailing"));
+  window.addEventListener("pageshow", () => boat.classList.remove("is-sailing"));
 
   const sendMessage = cleanedNumber => {
     phoneInput.value = "";
-    plane.classList.add("is-flying");
+    boat.classList.add("is-sailing");
     window.location.href = "https://api.whatsapp.com/send?phone=" + cleanedNumber;
   };
 
